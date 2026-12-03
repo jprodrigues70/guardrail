@@ -1,10 +1,10 @@
 # GuardRail
 
-![GuardRail logo](src/assets/guardrail-logo.svg)
+![GuardRail logo](src/assets/guardrail-logo.png)
 
-Extensão de navegador (Manifest V3) para reduzir erros de contexto ao navegar entre ambientes sensíveis.
+Produção e homologação costumam ter a mesma interface. Com as duas abas abertas, basta trocar de aba e seguir no automático para alterar um cadastro, disparar uma rotina ou testar uma operação no ambiente errado.
 
-A GuardRail monitora a URL da página atual com base em regras configuradas e aplica alertas visuais (borda + banner) quando houver correspondência.
+A **GuardRail** deixa o ambiente visível na própria página. Configure uma regra de URL para cada ambiente e a extensão exibe uma borda colorida e, se quiser, um banner como **Ambiente de Produção**. Assim, você consegue conferir onde está antes de agir, sem precisar comparar endereços parecidos a cada troca de aba.
 
 ## Principais recursos
 
@@ -97,7 +97,7 @@ Isso melhora a confiança operacional e facilita depuração de regras.
 
 ## Design e marca
 
-- Logo: [src/assets/guardrail-logo.svg](src/assets/guardrail-logo.svg)
+- Logo: [src/assets/guardrail-logo.png](src/assets/guardrail-logo.png)
 - Marca (ícone): [src/assets/guardrail-mark.svg](src/assets/guardrail-mark.svg)
 - Ícones da extensão: [src/icons/icon-16.png](src/icons/icon-16.png), [src/icons/icon-32.png](src/icons/icon-32.png), [src/icons/icon-48.png](src/icons/icon-48.png), [src/icons/icon-128.png](src/icons/icon-128.png)
 
